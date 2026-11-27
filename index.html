@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Picker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top navigation -->
+    <header class="topbar">
+        <div class="topbar-content">
+            <span class="brand-icon">✦</span>
+            <span>Random Name & Topic Picker</span>
+            <p id="resultCount">0 pairs generated</p>
+        </div>
+    </header>
+
+    <main class="app-container">
+
+        <!-- Page introduction -->
+        <section class="hero">
+            <div class="hero-text">
+                <span class="eyebrow">PAIR GENERATOR</span>
+                <h1>Create fair combinations in seconds.</h1>
+                <p>
+                    Add your participants and discussion topics,
+                    then let Random Picker create your combinations.
+                </p>
+            </div>
+        </section>
+
+        <!-- Names and Topics -->
+        <div class="input-container">
+
+            <section class="input-card">
+                <div class="card-heading">
+                    <div>
+                        <h2>Names</h2>
+                        <p>Add everyone taking part.</p>
+                    </div>
+                </div>
+
+                <div class="input-row">
+                    <input
+                        type="text"
+                        id="nameInput"
+                        placeholder="Enter a name"
+                    >
+                    <button id="addNameButton">+ Add</button>
+                </div>
+
+                <ul id="nameList"></ul>
+            </section>
+
+            <section class="input-card">
+                <div class="card-heading">
+                    <div>
+                        <h2>Topics</h2>
+                        <p>Add subjects to be assigned.</p>
+                    </div>
+                </div>
+
+                <div class="input-row">
+                    <input
+                        type="text"
+                        id="topicInput"
+                        placeholder="Enter a topic"
+                    >
+                    <button id="addTopicButton">+ Add</button>
+                </div>
+
+                <ul id="topicList"></ul>
+            </section>
+
+        </div>
+
+        <!-- Generate button -->
+        <section class="generate-panel">
+            <div class="generate-info">
+                <span class="generate-icon">✦</span>
+
+                <div>
+                    <h2>Ready to make your selections?</h2>
+                    <p>
+                        Generate random name and topic combinations
+                        with one click.
+                    </p>
+                </div>
+            </div>
+
+            <button id="pickButton">
+                ✦ Generate Random Pairs
+            </button>
+            <p id="countMessage" class="count-message"></p>
+        </section>
+
+        <!-- Generated results -->
+        <section class="results-card">
+
+            <div class="results-heading">
+                <div>
+                    <span class="eyebrow">LATEST DISTRIBUTION</span>
+                    <h2>Assigned topics</h2>
+                </div>
+
+                <button id="resetButton" class="reset-button">
+                    Reset results
+                </button>
+            </div>
+
+            <div class="table-heading">
+
+                <span>PERSON</span>
+                <span>ASSIGNED TOPICS</span>
+
+            </div>
+
+            <ul id="historyList"></ul>
+            
+            <p id="emptyMessage">
+                No pairs generated yet. Add names and topics to get started.
+            </p>
+
+            <p id="selectedName" class="hidden-result"></p>
+            <p id="selectedTopic" class="hidden-result"></p>
+        </section>
+
+
+<!-- Final distribution table -->
+        <section class="results-card distribution-card">
+
+        <div class="results-heading">
+                <div>
+                    <span class="eyebrow">FINAL DISTRIBUTION</span>
+                    <h2>Training Topics Assignment</h2>
+                </div>
+                <button id="downloadPdfButton" class="reset-button">
+                    Download PDF
+                </button>
+            </div>
+
+            <div class="table-wrapper">
+                <table id="distributionTable">
+                    <thead id="distributionHead"></thead>
+                    <tbody id="distributionBody"></tbody>
+                </table>
+            </div>
+
+        </section>
+
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/jspdf@4.2.1/dist/jspdf.umd.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/jspdf-autotable@5.0.9/dist/jspdf.plugin.autotable.min.js"></script>
+
+    <script src="script.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
